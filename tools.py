@@ -9,9 +9,9 @@ load_dotenv()
 
 tavily_client = TavilyClient(api_key = os.getenv("TAVILY_API_KEY"))
 
-@tool
-def web_search(query : str) -> str :
-    """ Search the web for recent and reliable information on a topic. Returns titles, URLs and snippets. """
+@tool("tavily_topic_search")
+def tavily_topic_search(query: str) -> str:
+    """Search Tavily for a natural-language topic query and return titles, URLs, and snippets."""
     results = tavily_client.search(query = query, max_results = 5)
 
     out = []
