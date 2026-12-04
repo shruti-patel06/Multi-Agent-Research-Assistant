@@ -4,6 +4,9 @@ langchain-core
 langchain-community
 langchain-groq
 
+# Streamlit UI
+streamlit
+
 # OpenAI
 openai
 
